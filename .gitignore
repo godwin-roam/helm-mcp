@@ -1,0 +1,26 @@
+# Personal
+BRAIN.md
+
+# Environment
+.env
+.env.local
+
+# Python (some MCPs)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Node (other MCPs)
+node_modules/
+dist/
+*.tsbuildinfo
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+
+# Logs
+*.log
